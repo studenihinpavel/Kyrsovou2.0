@@ -1,0 +1,3 @@
+﻿  matrixxx.c
+C:\Users\user\source\repos\matrix2_0\matrixxx.c(16,11): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+  matrix2_0.vcxproj -> C:\Users\user\source\repos\проект\x64\Debug\matrix2_0.exe
